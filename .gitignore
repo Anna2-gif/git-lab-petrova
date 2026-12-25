@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Редакторы и IDE
+.idea/
+.vscode/
+*.swp
+
+# Файлы Office
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Архивы и исполняемые файлы
+*.exe
+*.zip
+*.rar
+
+# Системные файлы
+Thumbs.db
+.DS_Store
